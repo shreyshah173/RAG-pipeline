@@ -1,0 +1,35 @@
+Python is a high-level, general-purpose programming language known for its simple and readable syntax. It is widely used for:
+
+Web development (e.g., with frameworks like Django and Flask)
+Data analysis and visualization
+Artificial intelligence and machine learning
+Automation and scripting
+Scientific computing
+Game development
+
+Python was created by Guido van Rossum and first released in 1991.
+
+Example
+
+A simple Python program that prints a message:
+
+print("Hello, World!")
+                
+Why Python is popular
+Easy to learn and read
+Large standard library
+Huge community and ecosystem
+Works on Windows, macOS, and Linux
+Supports multiple programming styles (procedural, object-oriented, functional)
+
+For example, you can add two numbers in Python:
+
+a = 5
+b = 3
+print(a + b)
+
+Output:
+
+8
+
+Python is often recommended as a first programming language because it lets beginners focus on problem-solving rather than complex syntax.
